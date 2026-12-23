@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#111827" />
+  <title>Dhaka Street Drive</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script type="importmap">
+    { "imports": { "three": "https://esm.sh/three@0.160.1" } }
+  </script>
+</head>
+<body>
+  <div id="game"></div>
+
+  <header class="hud">
+    <div class="brand">
+      <strong>ঢাকা স্ট্রিট ড্রাইভ</strong>
+      <span>Dhaka, Bangladesh</span>
+    </div>
+    <div class="stats">
+      <div><small>গতি</small><strong id="speed">0</strong><em>km/h</em></div>
+      <div><small>সময়</small><strong id="time">00:00</strong></div>
+    </div>
+  </header>
+
+  <div id="startScreen" class="panel">
+    <h1>ঢাকা স্ট্রিট ড্রাইভ</h1>
+    <p>পুরান ঢাকা স্টাইলের ছোট্ট শহরে গাড়ি চালাও।</p>
+    <button id="startButton">গেম শুরু</button>
+    <p class="controls"><b>WASD / Arrow</b> চালান · <b>R</b> রিসেট · <b>Space</b> ব্রেক</p>
+  </div>
+
+  <div class="minimap"><canvas id="map" width="180" height="180"></canvas></div>
+
+  <div class="mobile-controls" aria-label="Touch controls">
+    <button data-key="ArrowLeft" aria-label="বাম">◀</button>
+    <button data-key="ArrowUp" aria-label="সামনে">▲</button>
+    <button data-key="ArrowDown" aria-label="পিছনে">▼</button>
+    <button data-key="ArrowRight" aria-label="ডান">▶</button>
+  </div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
